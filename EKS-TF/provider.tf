@@ -11,7 +11,7 @@ terraform {
 
 # Configure the AWS Provider
 provider "aws" {
-  region                   = "ap-south-1"
+  region                   = "eu-west-1"
   shared_credentials_files = ["~/.aws/credentials"]  # Use AWS credentials file
   profile                  = "default"  # Specify AWS CLI profile if required
   default_tags {
